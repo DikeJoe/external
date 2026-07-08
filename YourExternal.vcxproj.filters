@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{6d9e5b5e-4a8b-4b14-8fba-53a5c2dae7db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\features">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gui">
+      <UniqueIdentifier>{7d4e5124-bca8-4d56-bc98-d456dcabcd54}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\memory">
+      <UniqueIdentifier>{897b26c7-3914-41d8-a1dd-2b4a53df7e53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\overlay">
+      <UniqueIdentifier>{348912ed-bca7-4cd1-bc93-a5bcfdcba812}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\sdk">
+      <UniqueIdentifier>{548912ed-bca7-4cd1-bc93-a5bcfdcba812}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ext">
+      <UniqueIdentifier>{123412ed-bca7-4cd1-bc93-a5bcfdcba812}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\memory\memory.cpp"><Filter>src\memory</Filter></ClCompile>
+    <ClCompile Include="src\overlay\overlay.cpp"><Filter>src\overlay</Filter></ClCompile>
+    <ClCompile Include="src\gui\gui.cpp"><Filter>src\gui</Filter></ClCompile>
+    <ClCompile Include="src\sdk\sdk.cpp"><Filter>src\sdk</Filter></ClCompile>
+    <ClCompile Include="src\features\aimbot\aimbot.cpp"><Filter>src\features</Filter></ClCompile>
+    <ClCompile Include="src\features\cache\cache.cpp"><Filter>src\features</Filter></ClCompile>
+    <ClCompile Include="src\features\visuals\visuals.cpp"><Filter>src\features</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui_draw.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui_tables.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui_widgets.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\backends\imgui_impl_win32.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\backends\imgui_impl_dx11.cpp"><Filter>ext</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\globals.h"><Filter>src\core</Filter></ClInclude>
+    <ClInclude Include="src\core\config.h"><Filter>src\core</Filter></ClInclude>
+    <ClInclude Include="src\core\types.h"><Filter>src\core</Filter></ClInclude>
+    <ClInclude Include="src\memory\memory.h"><Filter>src\memory</Filter></ClInclude>
+    <ClInclude Include="src\overlay\overlay.h"><Filter>src\overlay</Filter></ClInclude>
+    <ClInclude Include="src\gui\gui.h"><Filter>src\gui</Filter></ClInclude>
+    <ClInclude Include="src\sdk\sdk.h"><Filter>src\sdk</Filter></ClInclude>
+    <ClInclude Include="src\sdk\offsets.h"><Filter>src\sdk</Filter></ClInclude>
+    <ClInclude Include="src\features\aimbot\aimbot.h"><Filter>src\features</Filter></ClInclude>
+    <ClInclude Include="src\features\cache\cache.h"><Filter>src\features</Filter></ClInclude>
+    <ClInclude Include="src\features\visuals\visuals.h"><Filter>src\features</Filter></ClInclude>
+  </ItemGroup>
+</Project>
